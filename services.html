@@ -10,21 +10,42 @@
   <meta property="og:image" content="/assets/social-preview.png">
   <meta property="og:type" content="website">
   <link rel="icon" href="/favicon.ico" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="stylesheet" href="style.css?v=5" />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a class="logo" href="index.html">Erwinado</a>
-    <div class="nav-links">
-      <a href="services.html">Services</a>
-      <a href="about.html">Company</a>
-      <a href="resources.html">Resources</a>
-      <a href="contact.html" class="button">Talk to us</a>
+    <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Erwinado LLC, home">
+      <svg class="mark" viewBox="0 0 36 36" aria-hidden="true">
+        <path fill="#e23b2b" d="M4 4h20v7H11v4h10v6H11v4h13v7H4z"/>
+      </svg>
+      <span class="word">
+        <span class="word-name">erwinado</span>
+        <span class="word-sub">LLC</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <button type="button" class="icon-btn" data-open="search" aria-label="Search the site" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16.2 16.2L21 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <button type="button" class="icon-btn" data-open="menu" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
     </div>
-  </nav>
+  </header>
+  <div class="sheet" id="search" hidden>
+    <label class="sr" for="site-q">Search</label>
+    <input id="site-q" type="search" placeholder="Search" autocomplete="off">
+    <div class="hits" id="site-hits"></div>
+  </div>
+  <div class="sheet menu-sheet" id="menu" hidden>
+    <a href="services.html">Services</a>
+    <a href="about.html">Company</a>
+    <a href="resources.html">Resources</a>
+    <a href="contact.html">Contact</a>
+  </div>
 
 <main id="main">
 
@@ -50,4 +71,51 @@
     <p>Erwinado LLC · Oklahoma City</p>
     <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="nda.html">NDA</a></p>
   </footer>
+
+<script>
+(function () {
+  var pages = [
+    ["Services", "services.html", "review payment check brief"],
+    ["Company", "about.html", "jordan hayley maldonado founder"],
+    ["Resources", "resources.html", "what to send"],
+    ["Contact", "contact.html", "email message"],
+    ["Privacy", "privacy.html", "privacy"],
+    ["Terms", "terms.html", "terms"],
+    ["NDA", "nda.html", "nda"]
+  ];
+  var search = document.getElementById("search");
+  var menu = document.getElementById("menu");
+  var q = document.getElementById("site-q");
+  var hits = document.getElementById("site-hits");
+  function shut() {
+    search.hidden = true;
+    menu.hidden = true;
+    document.querySelectorAll("[data-open]").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+  }
+  document.querySelectorAll("[data-open]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var panel = document.getElementById(btn.getAttribute("data-open"));
+      var willOpen = panel.hidden;
+      shut();
+      panel.hidden = !willOpen;
+      btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      if (willOpen && panel === search) q.focus();
+    });
+  });
+  function render() {
+    var n = q.value.trim().toLowerCase();
+    hits.replaceChildren();
+    pages.forEach(function (p) {
+      if (n && (p[0] + " " + p[2]).toLowerCase().indexOf(n) < 0) return;
+      var a = document.createElement("a");
+      a.href = p[1];
+      a.textContent = p[0];
+      hits.appendChild(a);
+    });
+  }
+  q.addEventListener("input", render);
+  render();
+})();
+</script>
+
 </body></html>
