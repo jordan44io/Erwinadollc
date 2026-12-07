@@ -301,16 +301,29 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
 @keyframes pulse { 50% { opacity: .35; } }
 @keyframes sweep { from { top: -20%; } to { top: 110%; } }
 @media (max-width: 800px) {
-  .stage { min-height: auto; padding-top: 2.2rem; padding-bottom: 1.5rem; }
+  nav { align-items: center; }
+  .nav-links { gap: .2rem .7rem; }
+  .nav-links a { min-height: 36px; font-size: .86rem; }
+  .nav-links a.button { padding: .45rem .85rem; min-height: 36px; }
+  .stage { min-height: auto; padding: 1.6rem 1rem 1.2rem; display: flex; flex-direction: column; }
+  .stage-copy { max-width: none; order: 1; }
   .console {
     position: relative;
+    order: 2;
     width: 100%;
-    height: 460px;
+    height: auto;
     right: auto;
     top: auto;
-    margin-top: 1.5rem;
+    margin-top: 1.25rem;
     transform: none;
   }
-  .stage-copy { max-width: none; }
-  .feed li span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .console-body { grid-template-columns: 1fr; height: auto; }
+  .rail { display: none; }
+  .metrics { grid-template-columns: 1fr 1fr; }
+  .feed li { grid-template-columns: auto 1fr; }
+  .feed time { display: none; }
+  .feed li span { white-space: normal; }
+  .chart { height: 72px; }
 }
+
+.feed { list-style: none; }
