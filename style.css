@@ -56,10 +56,10 @@ nav {
 
 .button, button.button, .cta-button {
   display: inline-block;
-  background-color: #ff4141;
+  background-color: #9d1c1c;
   padding: 0.8rem 1.4rem;
   border-radius: 4px;
-  color: #fff;
+  color: #ffffff;
   font-weight: 600;
   border: 0;
   cursor: pointer;
@@ -69,7 +69,7 @@ nav {
 }
 
 .button:hover, button.button:hover, .cta-button:hover {
-  background-color: #e63636;
+  background-color: #7f1616;
 }
 
 .hero {
@@ -102,7 +102,7 @@ nav {
 .features h2 {
   font-size: 2rem;
   margin-bottom: 2rem;
-  color: #ff4141;
+  color: #ffb4a8;
 }
 
 .grid {
@@ -147,7 +147,7 @@ nav {
 }
 
 .contact-form .note {
-  color: #aaa;
+  color: #d0d0d0;
   font-size: 0.95rem;
 }
 
@@ -160,7 +160,13 @@ footer {
   padding: 2rem 1.25rem;
   text-align: center;
   font-size: 0.875rem;
-  color: #888;
+  color: #d0d0d0;
 }
 
 footer a { text-decoration: underline; }
+
+.feature h2 {
+  font-size: 1.25rem;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+}
