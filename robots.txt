@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jordan44io.github.io/Erwinadollc/sitemap.xml
+Sitemap: https://erwinado.com/sitemap.xml
