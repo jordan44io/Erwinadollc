@@ -1,62 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact – Erwinado LLC</title>
-  <meta name="description" content="Contact Erwinado LLC in Oklahoma City.">
-  <meta property="og:title" content="Contact – Erwinado LLC">
-  <meta property="og:description" content="Contact Erwinado LLC in Oklahoma City.">
-  <meta property="og:image" content="/assets/social-preview.png">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="stylesheet" href="style.css?v=5" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inquire — Erwinado</title>
+  <meta name="description" content="Erwinado LLC is the House of Maldonado’s technology and risk office in Oklahoma City. Selective clients. A written decision, not a software seat." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
   <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a class="logo" href="index.html">Erwinado</a>
-    <div class="nav-links">
-      <a href="about.html">About</a>
-      <a href="contact.html">Inquire</a>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html" aria-label="Erwinado, home"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none"><circle cx="40" cy="40" r="38.2" stroke="currentColor" stroke-width="0.6"/><circle cx="40" cy="40" r="33.2" stroke="currentColor" stroke-width="0.35"/><path d="M24 54V27.5L40 44.5L56 27.5V54" stroke="currentColor" stroke-width="1.35"/><path d="M31.5 54h17M40 18.5v6" stroke="currentColor" stroke-width="0.7"/></svg> Erwinado</a>
+      <nav class="nav-desk" aria-label="Primary"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html" aria-current="page">Inquire</a></nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">Menu</button>
     </div>
-  </nav>
-
-<main id="main">
-
-  <header class="page-hero">
-    <p class="kicker">Contact</p>
-    <h1>Request a conversation.</h1>
-    <p class="lede">Erwinado LLC, Oklahoma City. We reply by email.</p>
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html" aria-current="page">Inquire</a></nav>
   </header>
-  <section class="contact-form">
-    <form id="inquiry">
-      <label for="name">Full name</label>
-      <input id="name" name="name" required autocomplete="name">
-      <label for="email">Email</label>
-      <input id="email" name="email" type="email" required autocomplete="email">
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-      <button class="button" type="submit">Request a conversation</button>
-    </form>
-  </section>
-</main>
+  <main id="main">
 
-  <footer>
-    <p>Erwinado LLC · Oklahoma City</p>
-    <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="nda.html">NDA</a></p>
+<section class="wrap contact" style="display:grid;gap:2.5rem;padding:4rem 0 5rem">
+  <div>
+    <p class="kicker">Correspondence</p>
+    <h1>Request a conversation.</h1>
+    <p class="lede">Write to Jordan Maldonado at Erwinado LLC, Oklahoma City. Say which work you want: a risk review, a payment check, an owner brief, or a longer engagement. The form opens your email app. This page does not store the message. If the office can take it, you get a yes and, if needed, an NDA. If not, you get a no.</p>
+    <p class="display" style="font-size:1.5rem;margin-top:1.5rem">jordanmaldonado376@gmail.com</p>
+  </div>
+  <form id="inquiry">
+    <label><span class="kicker">Full name</span><input id="name" name="name" required autocomplete="name" /></label>
+    <label><span class="kicker">Email</span><input id="email" name="email" type="email" required autocomplete="email" /></label>
+    <label><span class="kicker">The matter</span><textarea id="message" name="message" rows="5" required></textarea></label>
+    <button class="submit" type="submit">Request a conversation</button>
+    <p class="fine" data-sent hidden>Your mail app should open. If it does not, write directly to jordanmaldonado376@gmail.com.</p>
+  </form>
+</section>
+
+  </main>
+  <footer class="site">
+    <div class="wrap foot">
+      <div>
+        <p class="kicker">The house</p>
+        <h2>House of Maldonado</h2>
+        <p class="fine">Erwinado LLC is the Maldonado family’s technology and risk office in Oklahoma City.</p>
+      </div>
+      <div>
+        <p class="kicker">The standard</p>
+        <ul class="fine"><li>Selective clients</li><li>A memo, not a seat</li><li>Reply from Jordan Maldonado</li></ul>
+      </div>
+      <div>
+        <p class="kicker">Paper</p>
+        <ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="nda.html">NDA</a></li></ul>
+      </div>
+    </div>
+    <p class="colophon">The name is carried, not advertised</p>
   </footer>
-
-<script>
-document.getElementById("inquiry").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var name = document.getElementById("name").value;
-  var email = document.getElementById("email").value;
-  var message = document.getElementById("message").value;
-  var body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
-  window.location.href = "mailto:jordanmaldonado376@gmail.com?subject=" + encodeURIComponent("Erwinado LLC — " + name) + "&body=" + encodeURIComponent(body);
-});
-</script>
-</body></html>
+  <script src="site.js"></script>
+</body>
+</html>

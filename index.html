@@ -1,39 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Erwinado</title>
-  <meta name="description" content="A private office in Oklahoma City.">
-  <meta property="og:title" content="Erwinado">
-  <meta property="og:description" content="A private office in Oklahoma City.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="stylesheet" href="style.css?v=5" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Erwinado — House of Maldonado</title>
+  <meta name="description" content="Erwinado LLC is the House of Maldonado’s technology and risk office in Oklahoma City. Selective clients. A written decision, not a software seat." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body class="home">
-
+<body>
   <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a class="logo" href="index.html">Erwinado</a>
-    <div class="nav-links">
-      <a href="about.html">About</a>
-      <a href="contact.html">Inquire</a>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html" aria-label="Erwinado, home"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none"><circle cx="40" cy="40" r="38.2" stroke="currentColor" stroke-width="0.6"/><circle cx="40" cy="40" r="33.2" stroke="currentColor" stroke-width="0.35"/><path d="M24 54V27.5L40 44.5L56 27.5V54" stroke="currentColor" stroke-width="1.35"/><path d="M31.5 54h17M40 18.5v6" stroke="currentColor" stroke-width="0.7"/></svg> Erwinado</a>
+      <nav class="nav-desk" aria-label="Primary"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html">Inquire</a></nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">Menu</button>
     </div>
-  </nav>
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html">Inquire</a></nav>
+  </header>
+  <main id="main">
 
-<main id="main" class="office">
-  <div class="mark" aria-hidden="true"><span>E</span></div>
-  <h1>Technology and risk. Kept quietly.</h1>
-  <p class="lede">A private office in Oklahoma City. For a limited number of clients.</p>
-  <p class="ask"><a href="contact.html">Request a conversation</a></p>
-</main>
+<section class="wrap hero">
+  <div>
+    <p class="kicker">House of Maldonado · Oklahoma City</p>
+    <h1>A private office for technology and risk.</h1>
+    <p class="lede">Erwinado LLC is how the Maldonado family does this work. Clients are few. Engagements are direct. What you leave with is a written decision — a memo you can hand to an insurer, a bank, or a partner.</p>
+    <div class="actions">
+      <a class="link" href="contact.html">Request a conversation</a>
+      <a class="link quiet" href="services.html">See the work</a>
+    </div>
+  </div>
+  <figure>
+    <img class="cover portrait" src="media/owners.jpg" width="1164" height="888" alt="Jordan Maldonado seated beside his father, owner of the house" />
+    <figcaption>
+      <p class="display">Jordan Maldonado and his father, owner.</p>
+      <p class="label stone">The house</p>
+    </figcaption>
+  </figure>
+</section>
+<div class="band">
+  <div class="wrap names">
+    <article>
+      <p class="kicker">The house</p>
+      <h2>Maldonado</h2>
+      <p>The family name. It is private. It is not a campaign, and it is not a fortune printed on the page.</p>
+    </article>
+    <article>
+      <p class="kicker">The office</p>
+      <h2>Erwinado LLC</h2>
+      <p>The name on the paper. A technology and risk practice in Oklahoma City, for the family and for a few clients.</p>
+    </article>
+    <article>
+      <p class="kicker">The product</p>
+      <h2>A written decision</h2>
+      <p>A memo you can use. Not a software seat, and not a claim that someone is watching the network overnight.</p>
+    </article>
+  </div>
+</div>
+<section class="wrap thirds">
+  <div>
+    <p class="kicker">Who it is for</p>
+    <h2>Owners who need a sentence they can stand behind.</h2>
+    <ul class="stone">
+      <li>A professional firm that needs insurance-ready policies, training, and a phishing exercise — fixed, not a platform.</li>
+      <li>An owner who must answer a bank or an insurer without hiring a full internal function.</li>
+      <li>Anyone about to pay a new instruction and unwilling to guess.</li>
+    </ul>
+  </div>
+  <div>
+    <p class="kicker">What it is not</p>
+    <h2>Not a product. Not a watch floor.</h2>
+    <ul class="stone">
+      <li>No software seat to buy.</li>
+      <li>No claim that a team is monitoring your network overnight.</li>
+      <li>No certification, and no test of your computers unless the memo says so.</li>
+      <li>No public ledger of the family’s wealth.</li>
+    </ul>
+  </div>
+</section>
+<figure class="wrap">
+  <img class="cover wide" src="media/prairie.jpg" width="1600" height="900" alt="Blue hour over open prairie, a low limestone pavilion with one lit window" />
+  <figcaption>
+    <p class="display">Oklahoma City. The office stays here.</p>
+    <p class="label stone">Place · not a brochure estate</p>
+  </figcaption>
+</figure>
+<section class="ink">
+  <div class="wrap section">
+    <p class="kicker">How an engagement moves</p>
+    <h2 style="font-size:clamp(2rem,4vw,3rem);max-width:18ch">Four steps. Then a memo.</h2>
+    <ol class="steps" style="list-style:none;padding:0;margin-top:2rem">
+      <li class="rule" style="padding-top:1.2rem"><p class="kicker">01</p><h3>You write</h3><p class="panel-text">Name the question: an insurance form, a bank’s ask, or a payment you are about to send.</p></li>
+      <li class="rule" style="padding-top:1.2rem"><p class="kicker">02</p><h3>We answer yes or no</h3><p class="panel-text">The office is selective. If the work conflicts with the law or another client, it is declined.</p></li>
+      <li class="rule" style="padding-top:1.2rem"><p class="kicker">03</p><h3>You send the facts</h3><p class="panel-text">The question, how money moves, and any new payment instruction. That is the whole list.</p></li>
+      <li class="rule" style="padding-top:1.2rem"><p class="kicker">04</p><h3>You receive a memo</h3><p class="panel-text">Scope is what the memo says. It is not a test of your computers and not a certification.</p></li>
+    </ol>
+    <p style="margin-top:2rem"><a class="link brass" href="resources.html">What to send</a></p>
+  </div>
+</section>
+<section class="wrap split" style="display:grid;gap:2.5rem;align-items:center;padding:4rem 0">
+  <img class="cover room" src="media/library.jpg" width="1600" height="1067" alt="A quiet private library with walnut shelves and an empty leather chair" />
+  <div>
+    <p class="kicker">The house</p>
+    <h2>The Maldonados keep the standard. Erwinado does the work.</h2>
+    <p class="stone">A dynasty, here, means one practice carried with the name: selective clients, documented scope, and the right to decline. The father owns the house. Jordan Maldonado answers.</p>
+    <p style="margin-top:1.5rem"><a class="link" href="about.html">Read the house</a></p>
+  </div>
+</section>
 
-<footer class="office-foot">
-  <p>Stewardship</p>
-  <p>The long view</p>
-  <p>Oklahoma City</p>
-</footer>
-<p class="fineprint"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
-</body></html>
+  </main>
+  <footer class="site">
+    <div class="wrap foot">
+      <div>
+        <p class="kicker">The house</p>
+        <h2>House of Maldonado</h2>
+        <p class="fine">Erwinado LLC is the Maldonado family’s technology and risk office in Oklahoma City.</p>
+      </div>
+      <div>
+        <p class="kicker">The standard</p>
+        <ul class="fine"><li>Selective clients</li><li>A memo, not a seat</li><li>Reply from Jordan Maldonado</li></ul>
+      </div>
+      <div>
+        <p class="kicker">Paper</p>
+        <ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="nda.html">NDA</a></li></ul>
+      </div>
+    </div>
+    <p class="colophon">The name is carried, not advertised</p>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>

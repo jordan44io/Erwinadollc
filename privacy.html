@@ -1,116 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy – Erwinado LLC</title>
-  <meta name="description" content="What Erwinado LLC collects on erwinado.com, and what it does not.">
-  <meta property="og:title" content="Privacy – Erwinado LLC">
-  <meta property="og:description" content="What Erwinado LLC collects on erwinado.com, and what it does not.">
-  <meta property="og:image" content="/assets/social-preview.png">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="stylesheet" href="style.css?v=5" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy — Erwinado</title>
+  <meta name="description" content="What erwinado.com keeps, and what it does not." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
   <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a class="logo" href="index.html">Erwinado</a>
-    <div class="nav-links">
-      <a href="about.html">About</a>
-      <a href="contact.html">Inquire</a>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html" aria-label="Erwinado, home"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none"><circle cx="40" cy="40" r="38.2" stroke="currentColor" stroke-width="0.6"/><circle cx="40" cy="40" r="33.2" stroke="currentColor" stroke-width="0.35"/><path d="M24 54V27.5L40 44.5L56 27.5V54" stroke="currentColor" stroke-width="1.35"/><path d="M31.5 54h17M40 18.5v6" stroke="currentColor" stroke-width="0.7"/></svg> Erwinado</a>
+      <nav class="nav-desk" aria-label="Primary"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html">Inquire</a></nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">Menu</button>
     </div>
-  </nav>
-
-<main id="main">
-
-  <header class="stage">
-    <div class="stage-copy">
-      <p class="kicker">Oklahoma City · Digital risk</p>
-      <h1>What this site keeps, and what it does not.</h1>
-      <p class="lede">Erwinado LLC does not run analytics and does not sell information. Updated December 8, 2026.</p>
-      <div class="actions">
-        <a class="button" href="contact.html">Talk to us</a>
-        <a class="button ghost" href="mailto:jordanmaldonado376@gmail.com">Email us</a>
-      </div>
-    </div>
-
-    <div class="console">
-      <div class="console-top">
-        <span class="dots"><i></i><i></i><i></i></span>
-        <span class="console-title">ERWINADO &nbsp;/&nbsp; PRIVACY</span>
-        <span class="live"><i></i> LIVE</span>
-      </div>
-      <div class="console-body">
-        <div class="rail">
-          <span class="on"></span><span></span><span></span><span></span><span></span>
-        </div>
-        <div class="screen">
-          <div class="metrics">
-            <div><em>ANALYTICS</em><strong class="ok">NONE</strong><small>not installed</small></div>
-            <div><em>ADS</em><strong class="ok">NONE</strong><small>not run</small></div>
-            <div><em>SOLD</em><strong class="ok">NO</strong><small>not for sale</small></div>
-            <div><em>COOKIES</em><strong class="ok">NONE</strong><small>set by us</small></div>
-          </div>
-          <div class="chart" aria-hidden="true">
-            <i style="height:42%"></i><i style="height:68%"></i><i style="height:54%"></i><i style="height:88%"></i><i style="height:46%"></i><i style="height:73%"></i><i style="height:61%"></i><i style="height:35%"></i><i style="height:80%"></i><i style="height:58%"></i><i style="height:92%"></i><i style="height:49%"></i>
-          </div>
-          <ul class="feed">
-            <li><b class="ok">HOST</b><span>GitHub Pages can log the IP, browser, and page</span><time>site</time></li>
-            <li><b>FONT</b><span>Cormorant Garamond loads from Google. Google sees the IP</span><time>type</time></li>
-            <li><b class="ok">FORM</b><span>The form opens your email app. It is not stored here</span><time>mail</time></li>
-            <li><b>KEEP</b><span>An engagement keeps what you send and the memo</span><time>work</time></li>
-          </ul>
-        </div>
-      </div>
-      <div class="scan"></div>
-    </div>
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html">Inquire</a></nav>
   </header>
+  <main id="main">
 
-  <section class="strip" aria-label="What the site does not do">
-    <div><strong>No analytics</strong><span>Nothing is installed to track a visit</span></div>
-    <div><strong>Not sold</strong><span>Information is not sold or rented</span></div>
-    <div><strong>No login</strong><span>No account on this website</span></div>
-  </section>
+<article class="wrap" style="padding:4rem 0 5rem;max-width:46rem">
+  <p class="kicker">Oklahoma City · Digital risk</p>
+  <h1>What this site keeps, and what it does not.</h1>
+  <p class="stone">Erwinado LLC does not run analytics and does not sell information. Updated December 26, 2026. These pages are static. The host can keep an ordinary server log — IP address, browser, and the page requested. We do not use that log to build a profile. There is no account on this website.</p>
+  <dl>
+    <div class="row"><dt class="kicker">Analytics</dt><dd class="display">None</dd><dd class="fine">Nothing is installed to track a visit.</dd></div>
+    <div class="row"><dt class="kicker">Sold</dt><dd class="display">No</dd><dd class="fine">Information is not sold or rented.</dd></div>
+    <div class="row"><dt class="kicker">Form</dt><dd class="display">Your mail app</dd><dd class="fine">The inquiry opens an email. It is not stored on this site.</dd></div>
+    <div class="row"><dt class="kicker">Type</dt><dd class="display">Google Fonts</dd><dd class="fine">The browser asks Google for the typefaces, so Google sees the IP.</dd></div>
+  </dl>
+</article>
 
-  <section class="section">
-    <h2>What a visit produces.</h2>
-    <p>This page covers erwinado.com. The pages are static files.</p>
-    <div class="grid">
-      <article class="feature"><h3>The host</h3><p>GitHub Pages serves the site. GitHub can keep an ordinary server log: IP address, browser type, and the page requested. We do not use that log to build a profile.</p></article>
-      <article class="feature"><h3>The typeface</h3><p>Pages load Cormorant Garamond from Google Fonts. Your browser asks Google for the file, so Google receives your IP address. We do not send Google your name or your message.</p></article>
-      <article class="feature"><h3>Cookies</h3><p>This site does not set its own cookies. There is no advertising cookie and no analytics cookie.</p></article>
+  </main>
+  <footer class="site">
+    <div class="wrap foot">
+      <div>
+        <p class="kicker">The house</p>
+        <h2>House of Maldonado</h2>
+        <p class="fine">Erwinado LLC is the Maldonado family’s technology and risk office in Oklahoma City.</p>
+      </div>
+      <div>
+        <p class="kicker">The standard</p>
+        <ul class="fine"><li>Selective clients</li><li>A memo, not a seat</li><li>Reply from Jordan Maldonado</li></ul>
+      </div>
+      <div>
+        <p class="kicker">Paper</p>
+        <ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="nda.html">NDA</a></li></ul>
+      </div>
     </div>
-  </section>
-
-  <section class="section">
-    <h2>What we actually keep.</h2>
-    <div class="grid">
-      <article class="step"><p class="num">01</p><h2>The form</h2><p>Send message opens your own email app, addressed to jordanmaldonado376@gmail.com. Nothing is stored on this website. If you send it, the note is in that inbox and in your sent mail. If the app does not open, nothing was sent.</p></article>
-      <article class="step"><p class="num">02</p><h2>The engagement</h2><p>If we take the work, we keep what you send and the memo we write. That can include your name, email, a domain, a payment instruction, or a form you asked us to read. We do not log into your email, your bank, or your network.</p></article>
-      <article class="step"><p class="num">03</p><h2>The record</h2><p>We do not sell that material and we do not put it on a marketing list. Email is Gmail. The site host is GitHub. Ask and we will tell you what we still have. Ask us to delete it and we will, unless the law requires a copy or we need the memo to show what we told you.</p></article>
-    </div>
-  </section>
-
-  <section class="section">
-    <h2>Two limits.</h2>
-    <div class="grid two">
-      <article class="feature"><h3>Children</h3><p>This site is not directed at children, and we do not knowingly collect information from them.</p></article>
-      <article class="feature"><h3>Changes</h3><p>If this page changes, the date in the first paragraph changes with it.</p></article>
-    </div>
-  </section>
-
-  <section class="cta">
-    <h2>Ask what we still have.</h2>
-    <p>Erwinado LLC, Oklahoma City. Email the address, or use the contact page.</p>
-    <a class="button" href="mailto:jordanmaldonado376@gmail.com">jordanmaldonado376@gmail.com</a>
-  </section>
-</main>
-
-  <footer>
-    <p>Erwinado LLC · Oklahoma City</p>
-    <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="nda.html">NDA</a></p>
+    <p class="colophon">The name is carried, not advertised</p>
   </footer>
-</body></html>
+  <script src="site.js"></script>
+</body>
+</html>

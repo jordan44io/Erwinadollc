@@ -1,37 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NDA – Erwinado LLC</title>
-  <meta name="description" content="How to request a mutual NDA from Erwinado LLC.">
-  <meta property="og:title" content="NDA – Erwinado LLC">
-  <meta property="og:description" content="How to request a mutual NDA from Erwinado LLC.">
-  <meta property="og:image" content="/assets/social-preview.png">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="stylesheet" href="style.css?v=5" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NDA — Erwinado</title>
+  <meta name="description" content="Mutual NDA for Erwinado engagements." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
   <a class="skip" href="#main">Skip to content</a>
-  <nav>
-    <a class="logo" href="index.html">Erwinado</a>
-    <div class="nav-links">
-      <a href="about.html">About</a>
-      <a href="contact.html">Inquire</a>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="index.html" aria-label="Erwinado, home"><svg viewBox="0 0 80 80" aria-hidden="true" fill="none"><circle cx="40" cy="40" r="38.2" stroke="currentColor" stroke-width="0.6"/><circle cx="40" cy="40" r="33.2" stroke="currentColor" stroke-width="0.35"/><path d="M24 54V27.5L40 44.5L56 27.5V54" stroke="currentColor" stroke-width="1.35"/><path d="M31.5 54h17M40 18.5v6" stroke="currentColor" stroke-width="0.7"/></svg> Erwinado</a>
+      <nav class="nav-desk" aria-label="Primary"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html">Inquire</a></nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">Menu</button>
     </div>
-  </nav>
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile"><a href="about.html">The House</a><a href="services.html">The Work</a><a href="resources.html">To Send</a><a href="contact.html">Inquire</a></nav>
+  </header>
+  <main id="main">
 
-<main id="main">
+<article class="wrap" style="padding:4rem 0 5rem;max-width:46rem">
+  <p class="kicker">Confidence</p>
+  <h1>Mutual NDA</h1>
+  <p class="stone">Engagements are confidential once both sides sign. Ask on the correspondence page and the NDA is sent to you. If you have your own paper, send it.</p>
+  <p style="margin-top:1.5rem"><a class="link" href="contact.html">Request the paper</a></p>
+</article>
 
-  <header class="page-hero"><h1>Mutual NDA</h1></header>
-  <section class="legal-text"><p>Engagements are confidential once both sides sign.</p><p>Ask on the contact page and the NDA is sent to you. If you have your own paper, send it.</p></section>
-</main>
-
-  <footer>
-    <p>Erwinado LLC · Oklahoma City</p>
-    <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="nda.html">NDA</a></p>
+  </main>
+  <footer class="site">
+    <div class="wrap foot">
+      <div>
+        <p class="kicker">The house</p>
+        <h2>House of Maldonado</h2>
+        <p class="fine">Erwinado LLC is the Maldonado family’s technology and risk office in Oklahoma City.</p>
+      </div>
+      <div>
+        <p class="kicker">The standard</p>
+        <ul class="fine"><li>Selective clients</li><li>A memo, not a seat</li><li>Reply from Jordan Maldonado</li></ul>
+      </div>
+      <div>
+        <p class="kicker">Paper</p>
+        <ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="nda.html">NDA</a></li></ul>
+      </div>
+    </div>
+    <p class="colophon">The name is carried, not advertised</p>
   </footer>
-</body></html>
+  <script src="site.js"></script>
+</body>
+</html>
