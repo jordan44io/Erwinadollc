@@ -63,7 +63,7 @@ header.bar {
 .menu-btn { display: none; min-width: 2.75rem; min-height: 2.75rem; border: 0; background: transparent; color: var(--ink); letter-spacing: .18em; text-transform: uppercase; font-size: .72rem; }
 .nav-mobile { display: none; border-top: 1px solid var(--line); padding: .5rem 1.25rem 1rem; }
 .nav-mobile a { display: flex; min-height: 3rem; align-items: center; font-family: var(--display); font-size: 1.8rem; }
-.hero { display: grid; gap: 2.5rem; align-items: end; padding: 3.5rem 0 4rem; }
+.hero { display: grid; gap: 2.5rem; align-items: center; padding: 3.5rem 0 4rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 2rem; }
 .link { display: inline-flex; align-items: center; min-height: 2.75rem; border-bottom: 1px solid var(--ink); font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; }
 .link.quiet { border-bottom: 0; color: var(--stone); }
@@ -78,7 +78,7 @@ figure { margin: 0; }
 figcaption { margin-top: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; align-items: baseline; }
 figcaption .display { font-size: 1.5rem; }
 .cover { width: 100%; object-fit: cover; }
-.cover.portrait { aspect-ratio: 4 / 3; object-position: center top; }
+.cover.portrait { aspect-ratio: auto; height: auto; object-fit: fill; }
 .cover.wide { aspect-ratio: 16 / 9; }
 .cover.room { aspect-ratio: 3 / 2; }
 .ink { background: var(--ink); color: var(--parchment); }
