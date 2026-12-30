@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Contact — Erwinado</title>
-  <meta name="description" content="Erwinado LLC is a technology and risk practice in Oklahoma City. Written advice for small professional firms." />
+  <meta name="description" content="Send the Owner Brief question to Jordan Maldonado at Erwinado LLC in Oklahoma City." />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,15 +26,23 @@
 <section class="wrap contact" style="display:grid;gap:2.5rem;padding:4rem 0 5rem">
   <div>
     <p class="kicker">Contact</p>
-    <h1>Request a conversation.</h1>
-    <p class="lede">Write to Jordan Maldonado at Erwinado LLC, Oklahoma City. Say which work you want: a risk review, a payment check, an owner brief, or a longer engagement. The form opens your email app. This page does not store the message. If the office can take it, you get a yes and, if needed, an NDA. If not, you get a no.</p>
-    <p class="display" style="font-size:1.5rem;margin-top:1.5rem">jordanmaldonado376@gmail.com</p>
+    <h1>Send the question.</h1>
+    <p class="lede">Write to Jordan Maldonado at Erwinado LLC, Oklahoma City. For the $350 Owner Brief, send the question an insurer, a client, or a bank has already asked. Erwinado confirms the brief fits before payment. The form opens your email app. This page does not store the message. If the office can take it, you get a yes. If not, you get a no.</p>
+    <p class="display" style="font-size:1.5rem;margin-top:1.5rem"><a href="mailto:jordanmaldonado376@gmail.com">jordanmaldonado376@gmail.com</a></p>
   </div>
   <form id="inquiry">
     <label><span class="kicker">Full name</span><input id="name" name="name" required autocomplete="name" /></label>
     <label><span class="kicker">Email</span><input id="email" name="email" type="email" required autocomplete="email" /></label>
-    <label><span class="kicker">The matter</span><textarea id="message" name="message" rows="5" required></textarea></label>
-    <button class="submit" type="submit">Request a conversation</button>
+    <label><span class="kicker">The matter</span>
+      <select id="topic" name="topic">
+        <option>Owner Brief — $350</option>
+        <option>Cyber Insurance Readiness Pack — after the brief</option>
+        <option>NDA</option>
+        <option>Another question</option>
+      </select>
+    </label>
+    <label><span class="kicker">The question</span><textarea id="message" name="message" rows="5" required></textarea></label>
+    <button class="submit" type="submit">Send the question</button>
     <p class="fine" data-sent hidden>Your mail app should open. If it does not, write directly to jordanmaldonado376@gmail.com.</p>
   </form>
 </section>
@@ -45,15 +53,15 @@
       <div>
         <p class="kicker">Erwinado LLC</p>
         <h2>Oklahoma City</h2>
-        <p class="fine">Technology and risk advice for small professional firms.</p>
+        <p class="fine">The $350 Owner Brief for small professional firms.</p>
       </div>
       <div>
         <p class="kicker">The standard</p>
-        <ul class="fine"><li>Selective clients</li><li>A written memo</li><li>Reply from Jordan Maldonado</li></ul>
+        <ul class="fine"><li>Question first</li><li>Payment follows a yes</li><li>Reply from Jordan Maldonado</li></ul>
       </div>
       <div>
         <p class="kicker">Legal</p>
-        <ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="nda.html">NDA</a></li></ul>
+        <ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li><li><a href="nda.html">NDA</a></li><li><a href="pay.html">How payment works</a></li></ul>
       </div>
     </div>
     <p class="colophon">Erwinado LLC · Oklahoma City</p>
