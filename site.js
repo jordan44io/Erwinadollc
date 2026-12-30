@@ -33,14 +33,22 @@
   });
   paint();
 
+  var topicEl = document.getElementById("topic");
+  if (topicEl) {
+    var matter = "";
+    try { matter = new URLSearchParams(window.location.search).get("matter") || ""; } catch (e) { matter = ""; }
+    if (matter === "brief" || matter === "pack" || matter === "nda" || matter === "other") {
+      topicEl.value = matter;
+    }
+  }
+
   var form = document.getElementById("inquiry");
   if (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var name = document.getElementById("name").value;
       var email = document.getElementById("email").value;
-      var topicEl = document.getElementById("topic");
-      var topic = topicEl ? topicEl.value : "";
+      var topic = topicEl ? topicEl.options[topicEl.selectedIndex].text : "";
       var message = document.getElementById("message").value;
       var body = "Name: " + name + "\nEmail: " + email +
         (topic ? "\nTopic: " + topic : "") + "\n\n" + message;
